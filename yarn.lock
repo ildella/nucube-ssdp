@@ -170,7 +170,7 @@
       "checksum": null,
       "resolution": {
         "resolution": "@ildella/nucube-ssdp@workspace:@ildella/nucube-ssdp",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "dependencies": {
           "@eslint/js": "10.0.1",
           "@stylistic/eslint-plugin": "5.10.0",
@@ -178,7 +178,7 @@
           "eslint": "10.14.0",
           "eslint-nostandard": "1.5.0",
           "exstream.js": "0.25.0",
-          "fast-xml-parser": "5.11.2",
+          "fast-xml-parser": "^5.12.1",
           "globals": "17.13.0",
           "uuid": "14.0.3",
           "vite": "8.3.5",
@@ -242,7 +242,7 @@
         "version": "1.1.1"
       }
     },
-    "@nodable/entities@npm:^3.0.1": {
+    "@nodable/entities@npm:^3.1.0": {
       "checksum": "4a306f2632f4aa86e29ef39a273e2c1151c29cfaa0abb53ee63e1a621a062621887c2c3547074b224d96361f2a9a4deaf2e3b8212a39519e3afbb15208cad1f0",
       "resolution": {
         "resolution": "@nodable/entities@npm:3.1.0",
@@ -1092,28 +1092,28 @@
         "version": "2.0.6"
       }
     },
-    "fast-xml-builder@npm:^1.2.0": {
-      "checksum": "6a7c4478b0e9864b559bc09e1d7a037aa5e999af67d148ac4af6eb94cda93bb891d7fb57879c42eceefd098284a879bab57f39bc020afc33e256f08405f11210",
+    "fast-xml-builder@npm:^1.3.2": {
+      "checksum": "18275080092cb74f868a91ec853188e81c5e1b476d08d92237dee6539905e9a3a125bda42269807b7b4d0366586f215cfbdcc1f9d4aafbc5c4c309c32bc318f0",
       "resolution": {
-        "resolution": "fast-xml-builder@npm:1.2.0",
-        "version": "1.2.0",
+        "resolution": "fast-xml-builder@npm:1.3.2",
+        "version": "1.3.2",
         "dependencies": {
-          "path-expression-matcher": "^1.5.0",
-          "xml-naming": "^0.1.0"
+          "path-expression-matcher": "^1.6.2",
+          "xml-naming": "^0.3.0"
         }
       }
     },
-    "fast-xml-parser@npm:5.11.2": {
-      "checksum": "02f763b055b7db7342a2a8d3e8c1aac41adfba530e2b43484b78858a19f4cdb4c4fc706a468b2c2236e002ef120750fe8656b46e8706b9bb3dfa74e4d2b241df",
+    "fast-xml-parser@npm:^5.12.1": {
+      "checksum": "82946db4398f27ad4694018afb7f4f2dcff5ffffcc16bd13d1e5924c981298ed0f3125d41d9388a929e4c755627b8531c2c40f15adce695798371405cfad5939",
       "resolution": {
-        "resolution": "fast-xml-parser@npm:5.11.2",
-        "version": "5.11.2",
+        "resolution": "fast-xml-parser@npm:5.12.1",
+        "version": "5.12.1",
         "dependencies": {
-          "@nodable/entities": "^3.0.1",
-          "fast-xml-builder": "^1.2.0",
-          "is-unsafe": "^2.0.0",
+          "@nodable/entities": "^3.1.0",
+          "fast-xml-builder": "^1.3.2",
+          "is-unsafe": "^2.0.3",
           "path-expression-matcher": "^1.6.2",
-          "strnum": "^2.4.2",
+          "strnum": "^2.5.1",
           "xml-naming": "^0.3.0"
         }
       }
@@ -1277,11 +1277,11 @@
         }
       }
     },
-    "is-unsafe@npm:^2.0.0": {
-      "checksum": "61730d654b45f8b70a5a098a79ef2c1a943d8e892a089ce2ebac533406a02bd39e95226b12d9c29ebb3365608b4a568a5780c09232a8a66e4423f0b716657401",
+    "is-unsafe@npm:^2.0.3": {
+      "checksum": "3537d8284b04be621e5f0f0752084f82a323d0882b020078e70ccc2ed3d0aadededdaa7733056ad0c09f46d484f7c5112784061f75b6dd5b9ecc95ef5556bb9e",
       "resolution": {
-        "resolution": "is-unsafe@npm:2.0.2",
-        "version": "2.0.2"
+        "resolution": "is-unsafe@npm:2.0.3",
+        "version": "2.0.3"
       }
     },
     "isexe@npm:^2.0.0": {
@@ -1700,13 +1700,6 @@
         "version": "4.0.0"
       }
     },
-    "path-expression-matcher@npm:^1.5.0": {
-      "checksum": "3ffc915f118607ca3b584624ba5afae40cf31d797c904c26c268a4b8ae58e3a630acc7c083749f106a1ca8be5acd11f64ffb92fe9f953e5c454baf9e1927f2a4",
-      "resolution": {
-        "resolution": "path-expression-matcher@npm:1.5.0",
-        "version": "1.5.0"
-      }
-    },
     "path-expression-matcher@npm:^1.6.2": {
       "checksum": "bafd39e884864b459b36afc819909253f1c3937c77a33f65ffc77d1611d197d070a0b8130a86d4cc5e2500f3b75c71a4ab558312bf4a3ea815cce184b27130b8",
       "resolution": {
@@ -1873,7 +1866,7 @@
         "version": "4.3.0"
       }
     },
-    "strnum@npm:^2.4.2": {
+    "strnum@npm:^2.5.1": {
       "checksum": "94309463aef51547b2fc1f3a511bbaf2bea2de81f57c84485d1b5f3aade6c81d47f1f4258d8c65a807e604a81f69421f8499495a1faa643635fb086895184799",
       "resolution": {
         "resolution": "strnum@npm:2.5.1",
@@ -2104,13 +2097,6 @@
       "resolution": {
         "resolution": "word-wrap@npm:1.2.5",
         "version": "1.2.5"
-      }
-    },
-    "xml-naming@npm:^0.1.0": {
-      "checksum": "7ac47e6415846fca3e396058b14534c8f2e0fc6a899f7d9a7d2bdf26f1685f33d8cebe29d8325bd4de277d3917a2fc0fcb8f1d61404d8262cb9d3ec072471563",
-      "resolution": {
-        "resolution": "xml-naming@npm:0.1.0",
-        "version": "0.1.0"
       }
     },
     "xml-naming@npm:^0.3.0": {
